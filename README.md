@@ -62,24 +62,34 @@ Se incluyeron múltiples casos negativos para validar:
 A01797147_A6.2/
 │
 ├── src/
-│ ├── hotel.py
-│ ├── customer.py
-│ ├── reservation.py
-│ ├── storage.py
-│ └── init.py
+│   ├── __init__.py
+│   ├── customer.py
+│   ├── hotel.py
+│   ├── reservation.py
+│   └── storage.py
 │
 ├── tests/
-│ ├── test_hotel.py
-│ ├── test_customer.py
-│ ├── test_reservation.py
-│ └── test_storage.py
+│   ├── __init__.py
+│   ├── test_customer.py
+│   ├── test_hotel.py
+│   ├── test_reservation.py
+│   └── test_storage.py
+│
+├── data/
+│   ├── customers.json
+│   ├── hotels.json
+│   └── reservations.json
 │
 ├── results/
-│ ├── coverage_report.txt
-│ ├── pylint_report.txt
-│ └── flake8_report.txt
+│   ├── coverage_report.txt
+│   ├── pylint_report.txt
+│   └── flake8_report.txt
 │
-└── README.md
+├── htmlcov/
+│
+├── README.md
+└── requirements.txt
+
 
 ---
 
