@@ -57,38 +57,12 @@ Se incluyeron múltiples casos negativos para validar:
 
 ---
 
-#  Estructura del Proyecto
+## Organización del Proyecto
 
-A01797147_A6.2/
-│
-├── src/
-│   ├── __init__.py
-│   ├── customer.py
-│   ├── hotel.py
-│   ├── reservation.py
-│   └── storage.py
-│
-├── tests/
-│   ├── __init__.py
-│   ├── test_customer.py
-│   ├── test_hotel.py
-│   ├── test_reservation.py
-│   └── test_storage.py
-│
-├── data/
-│   ├── customers.json
-│   ├── hotels.json
-│   └── reservations.json
-│
-├── results/
-│   ├── coverage_report.txt
-│   ├── pylint_report.txt
-│   └── flake8_report.txt
-│
-├── htmlcov/
-│
-├── README.md
-└── requirements.txt
+- **src/** → Contiene la lógica del sistema (Hotel, Customer, Reservation, Storage).
+- **tests/** → Pruebas unitarias con unittest.
+- **data/** → Archivos JSON utilizados para persistencia.
+- **results/** → Reportes de pylint, flake8 y coverage.
 
 
 ---
